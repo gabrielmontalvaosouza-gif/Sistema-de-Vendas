@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="VendasModel.Cliente"/>
+    <fullyQualifiedTypeName name="javax.management.ConstructorParameters"/>
+    <fullyQualifiedTypeName name="view.ClienteView"/>
+    <fullyQualifiedTypeName name="controller.ClienteController"/>
+    <fullyQualifiedTypeName name="java.lang.reflect.Constructor"/>
+</qualifiedTypeNameHistroy>
